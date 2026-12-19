@@ -6,6 +6,12 @@
     {"titel": "KetOn", "art": "Keto app, working title", "text": "Counts net carbs to the gram and shows where your weight is heading. Demo in German.", "link": "https://fewoxxprivate.github.io/keto-demo/", "bild": "bilder/keton.jpg", "aktion": "Open demo"}
   ],
   "stuecke": [
+    {"ordner": "beethoven-fifth", "titel": "Beethoven’s Fifth", "zeile": "Beethoven, 1808. Darkstep, 2026.", "dauer": "0:52",
+     "text": "The most famous four notes in music start with a rest. The video puts a kick drum in that gap, and Beethoven’s Fifth becomes drum and bass: one dark drop, one at half the speed, and one with everything.",
+     "quellen": [
+       ["Opening", "Berlin Philharmonic, conducted by Arthur Nikisch, 1913, public domain", "https://archive.org/details/Beethoven_Sinf5-1_BPhO-Nikisch_EQ"],
+       ["Strings, horn, trombone and timpani", "VSCO 2 Community Edition, CC0", "https://github.com/sgossner/VSCO-2-CE"],
+       ["Drums", "Sonic Pi samples, CC0", "https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples"]]},
     {"ordner": "morning-mood", "titel": "Morning Mood", "zeile": "Grieg, 1875. Drum and bass, 2026.", "dauer": "0:49",
      "text": "Six slow notes and four quick ones, and Grieg’s melody fills eight beats of drum and bass. The video builds it up layer by layer, then plays with the tune in three drops: twice as fast, jumping, and big.",
      "quellen": [
