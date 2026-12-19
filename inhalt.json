@@ -1,7 +1,7 @@
 {
   "adresse": "https://fewoxxprivate.github.io/",
   "projekte": [
-    {"titel": "Remixing Classics", "art": "Musik", "text": "Berühmte klassische Melodien, Schritt für Schritt in moderne Musik verwandelt.", "link": "musik/", "bild": "bilder/musik.jpg", "aktion": "Zu den Stücken"},
+    {"titel": "Remixing Classics", "art": "Musik", "text": "Berühmte klassische Melodien, Schritt für Schritt in moderne Musik verwandelt.", "link": "musik/", "bild": "bilder/music.jpg", "aktion": "Zu den Stücken"},
     {"titel": "Unchayn", "art": "Nichtraucher-App", "text": "Begleitet dich beim Aufhören und rechnet aus, was du an Geld, Zeit und Gesundheit gewinnst.", "link": "https://fewoxxprivate.github.io/unchayn-demo/", "bild": "bilder/unchayn.jpg", "aktion": "Demo öffnen"},
     {"titel": "KetOn", "art": "Keto-App, Arbeitstitel", "text": "Zählt Netto-Carbs aufs Gramm genau und zeigt, wohin sich dein Gewicht entwickelt.", "link": "https://fewoxxprivate.github.io/keto-demo/", "bild": "bilder/keton.jpg", "aktion": "Demo öffnen"}
   ],
