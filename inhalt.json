@@ -1,16 +1,16 @@
 {
   "adresse": "https://fewoxxprivate.github.io/",
   "projekte": [
-    {"titel": "Remixing Classics", "art": "Musik", "text": "Berühmte klassische Melodien, Schritt für Schritt in moderne Musik verwandelt.", "link": "musik/", "bild": "bilder/music.jpg", "aktion": "Zu den Stücken"},
-    {"titel": "Unchayn", "art": "Nichtraucher-App", "text": "Begleitet dich beim Aufhören und rechnet aus, was du an Geld, Zeit und Gesundheit gewinnst.", "link": "https://fewoxxprivate.github.io/unchayn-demo/", "bild": "bilder/unchayn.jpg", "aktion": "Demo öffnen"},
-    {"titel": "KetOn", "art": "Keto-App, Arbeitstitel", "text": "Zählt Netto-Carbs aufs Gramm genau und zeigt, wohin sich dein Gewicht entwickelt.", "link": "https://fewoxxprivate.github.io/keto-demo/", "bild": "bilder/keton.jpg", "aktion": "Demo öffnen"}
+    {"titel": "Remixing Classics", "art": "Music", "text": "Famous classical melodies, turned into modern music step by step.", "link": "music/", "bild": "bilder/music.jpg", "aktion": "See the tracks"},
+    {"titel": "Unchayn", "art": "Quit-smoking app", "text": "Helps you quit and shows the money, time and health you win back. Demo in German.", "link": "https://fewoxxprivate.github.io/unchayn-demo/", "bild": "bilder/unchayn.jpg", "aktion": "Open demo"},
+    {"titel": "KetOn", "art": "Keto app, working title", "text": "Counts net carbs to the gram and shows where your weight is heading. Demo in German.", "link": "https://fewoxxprivate.github.io/keto-demo/", "bild": "bilder/keton.jpg", "aktion": "Open demo"}
   ],
   "stuecke": [
-    {"ordner": "libiamo", "titel": "Libiamo", "zeile": "Verdi, 1853. Drum and Bass, 2026.", "dauer": "0:49",
-     "text": "Das Trinklied aus „La Traviata“ zählt bis drei, Drum and Bass zählt bis vier. Das Video zeigt, wie beides zusammenfindet: schneiden, verschieben, neuer Bass, Drop.",
+    {"ordner": "libiamo", "titel": "Libiamo", "zeile": "Verdi, 1853. Drum and bass, 2026.", "dauer": "0:49",
+     "text": "The drinking song from La Traviata counts in three. Drum and bass counts in four. The video shows how they come together: cut it, slide it, change the bass, drop.",
      "quellen": [
-       ["Gesang", "Enrico Caruso und Alma Gluck, 1914", "https://archive.org/details/78_traviata-brindisi-libiam-nei-lieti-calici-a-bumper-well-drain_enrico-caruso-alma_gbia0028426a"],
-       ["Gesang und Orchester", "Singing Sergeants, United States Air Force Band, 2011", "https://commons.wikimedia.org/wiki/File:%22Brindisi%22_from_La_Traviata_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3"],
-       ["Drums", "Sonic Pi Samples, CC0", "https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples"]]}
+       ["Vocals", "Enrico Caruso and Alma Gluck, 1914", "https://archive.org/details/78_traviata-brindisi-libiam-nei-lieti-calici-a-bumper-well-drain_enrico-caruso-alma_gbia0028426a"],
+       ["Vocals and orchestra", "Singing Sergeants, United States Air Force Band, 2011", "https://commons.wikimedia.org/wiki/File:%22Brindisi%22_from_La_Traviata_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3"],
+       ["Drums", "Sonic Pi samples, CC0", "https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples"]]}
   ]
 }
