@@ -6,6 +6,12 @@
     {"titel": "KetOn", "art": "Keto app, working title", "text": "Counts net carbs to the gram and shows where your weight is heading. Demo in German.", "link": "https://fewoxxprivate.github.io/keto-demo/", "bild": "bilder/keton.jpg", "aktion": "Open demo"}
   ],
   "stuecke": [
+    {"ordner": "lacrimosa", "titel": "Lacrimosa", "zeile": "Mozart, 1791. Drum and bass, 2026.", "dauer": "0:53",
+     "text": "Mozart’s Lacrimosa moves in four groups of three. That makes twelve steps, and a bar of drum and bass has sixteen. The four left over go to a wobble bass, while the strings carry the tune through three drops.",
+     "quellen": [
+       ["Choir and orchestra", "Wiener Hofmusikkapelle, conducted by Josef Krips, 1950, public domain in the EU", "https://commons.wikimedia.org/wiki/File:Mozart_-_Requiem_(Krips)_-_VIII._Lacrimosa.flac"],
+       ["Strings, horn and timpani", "VSCO 2 Community Edition, CC0", "https://github.com/sgossner/VSCO-2-CE"],
+       ["Drums", "Sonic Pi samples, CC0", "https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples"]]},
     {"ordner": "beethoven-fifth", "titel": "Beethoven’s Fifth", "zeile": "Beethoven, 1808. Darkstep, 2026.", "dauer": "0:52",
      "text": "The most famous four notes in music start with a rest. The video puts a kick drum in that gap, and Beethoven’s Fifth becomes drum and bass: one dark drop, one at half the speed, and one with everything.",
      "quellen": [
