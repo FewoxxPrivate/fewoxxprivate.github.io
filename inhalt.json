@@ -6,6 +6,12 @@
     {"titel": "KetOn", "art": "Keto app, working title", "text": "Counts net carbs to the gram and shows where your weight is heading. Demo in German.", "link": "https://fewoxxprivate.github.io/keto-demo/", "bild": "bilder/keton.jpg", "aktion": "Open demo"}
   ],
   "stuecke": [
+    {"ordner": "lacrimosa-cut-up", "titel": "Lacrimosa, Cut Up", "zeile": "Mozart, 1791. Drum and bass, 2026.", "dauer": "0:53",
+     "text": "A second take on Mozart’s Lacrimosa, made from the choir itself. The voices count in three, the drums in four, and together they trip. So the video cuts the word into four pieces, slides them into place and fills the gap with bass.",
+     "quellen": [
+       ["Choir and orchestra", "Wiener Hofmusikkapelle, conducted by Josef Krips, 1950, public domain in the EU", "https://commons.wikimedia.org/wiki/File:Mozart_-_Requiem_(Krips)_-_VIII._Lacrimosa.flac"],
+       ["Strings and timpani", "VSCO 2 Community Edition, CC0", "https://github.com/sgossner/VSCO-2-CE"],
+       ["Drums", "Sonic Pi samples, CC0", "https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples"]]},
     {"ordner": "lacrimosa", "titel": "Lacrimosa", "zeile": "Mozart, 1791. Drum and bass, 2026.", "dauer": "0:53",
      "text": "Mozart’s Lacrimosa moves in four groups of three. That makes twelve steps, and a bar of drum and bass has sixteen. The four left over go to a wobble bass, while the strings carry the tune through three drops.",
      "quellen": [

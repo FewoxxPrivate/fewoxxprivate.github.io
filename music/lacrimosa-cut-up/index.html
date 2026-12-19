@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lacrimosa, Cut Up – Remixing Classics</title>
+<meta name="description" content="Mozart, 1791. Drum and bass, 2026.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b090c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lacrimosa, Cut Up – Remixing Classics">
+<meta property="og:description" content="Mozart, 1791. Drum and bass, 2026.">
+<meta property="og:url" content="https://fewoxxprivate.github.io/music/lacrimosa-cut-up/">
+<meta property="og:image" content="https://fewoxxprivate.github.io/music/lacrimosa-cut-up/teilen.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../symbol.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../stil.css">
+</head>
+<body>
+<nav><a href="../">← Remixing Classics</a></nav>
+<main class="stueck">
+<video controls playsinline preload="metadata" poster="poster.jpg" width="1080" height="1920" aria-label="Video: Lacrimosa, Cut Up"><source src="lacrimosa-cut-up.mp4" type="video/mp4"></video>
+<div><h1>Lacrimosa, Cut Up</h1><p class="zeile">Mozart, 1791. Drum and bass, 2026.</p><p>A second take on Mozart’s Lacrimosa, made from the choir itself. The voices count in three, the drums in four, and together they trip. So the video cuts the word into four pieces, slides them into place and fills the gap with bass.</p><button id="teilen" type="button">Share link</button><dl><dt>Choir and orchestra</dt><dd><a href="https://commons.wikimedia.org/wiki/File:Mozart_-_Requiem_(Krips)_-_VIII._Lacrimosa.flac">Wiener Hofmusikkapelle, conducted by Josef Krips, 1950, public domain in the EU</a></dd><dt>Strings and timpani</dt><dd><a href="https://github.com/sgossner/VSCO-2-CE">VSCO 2 Community Edition, CC0</a></dd><dt>Drums</dt><dd><a href="https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples">Sonic Pi samples, CC0</a></dd></dl></div>
+</main>
+<footer></footer>
+<script>
+document.getElementById("teilen").addEventListener("click", async ev => {
+  const b = ev.currentTarget, u = location.href.split("#")[0];
+  try {
+    if (navigator.share && matchMedia("(pointer:coarse)").matches) { await navigator.share({title: document.title, url: u}); return; }
+    await navigator.clipboard.writeText(u); b.textContent = "Link copied";
+  } catch (f) { if (f.name !== "AbortError") b.textContent = u; }
+  setTimeout(() => b.textContent = "Share link", 2500);
+});
+</script>
+</body>
+</html>
