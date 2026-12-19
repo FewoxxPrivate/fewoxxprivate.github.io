@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morning Mood – Remixing Classics</title>
+<meta name="description" content="Grieg, 1875. Jump up, 2026.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b090c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Morning Mood – Remixing Classics">
+<meta property="og:description" content="Grieg, 1875. Jump up, 2026.">
+<meta property="og:url" content="https://fewoxxprivate.github.io/music/morning-mood/">
+<meta property="og:image" content="https://fewoxxprivate.github.io/music/morning-mood/teilen.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../symbol.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../stil.css">
+</head>
+<body>
+<nav><a href="../">← Remixing Classics</a></nav>
+<main class="stueck">
+<video controls playsinline preload="metadata" poster="poster.jpg" width="1080" height="1920" aria-label="Video: Morning Mood"><source src="morning-mood.mp4" type="video/mp4"></video>
+<div><h1>Morning Mood</h1><p class="zeile">Grieg, 1875. Jump up, 2026.</p><p>Grieg’s melody moves in six. Drum and bass moves in eight. That leaves two gaps, and the bass horn jumps right in. Built up layer by layer, with two drops and a key change.</p><button id="teilen" type="button">Share link</button><dl><dt>Flute and orchestra</dt><dd><a href="https://archive.org/details/MusopenCollectionAsFlac">Czech National Symphony Orchestra for Musopen, 2012, public domain</a></dd><dt>Drums</dt><dd><a href="https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples">Sonic Pi samples, CC0</a></dd></dl></div>
+</main>
+<footer></footer>
+<script>
+document.getElementById("teilen").addEventListener("click", async ev => {
+  const b = ev.currentTarget, u = location.href.split("#")[0];
+  try {
+    if (navigator.share && matchMedia("(pointer:coarse)").matches) { await navigator.share({title: document.title, url: u}); return; }
+    await navigator.clipboard.writeText(u); b.textContent = "Link copied";
+  } catch (f) { if (f.name !== "AbortError") b.textContent = u; }
+  setTimeout(() => b.textContent = "Share link", 2500);
+});
+</script>
+</body>
+</html>
