@@ -1,0 +1,26 @@
+:root{--grund:#0b090c;--text:#fff8ec;--leise:#b9aeb0;--gold:#ffe2a0;--rot:#ff2c3e;--linie:#2c2328}
+*{box-sizing:border-box}
+body{margin:0;background:var(--grund);color:var(--text);font:400 1.06rem/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;-webkit-text-size-adjust:100%}
+main,nav,footer{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2{font-family:Bahnschrift,"DIN Alternate","Roboto Condensed","Arial Narrow",sans-serif;font-weight:700;font-stretch:condensed;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(3rem,11vw,6rem)}h2{font-size:1.95rem}
+p{margin:0;max-width:56ch}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:6px}
+nav{padding:22px 0 0}nav a{display:inline-block;padding:10px 0;color:var(--leise);text-decoration:none}nav a:hover{color:var(--text)}
+header{padding:clamp(28px,7vw,72px) 0 clamp(26px,4vw,44px)}header p{margin-top:16px;color:var(--leise);font-size:1.15rem}
+.projekte{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:40px 28px;padding:0;margin:0;list-style:none}
+.projekte a{display:block;text-decoration:none}
+.projekte img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px;border:1px solid var(--linie);transition:border-color .2s}
+.projekte a:hover img{border-color:var(--gold)}
+.projekte .art{color:var(--leise);margin:18px 0 4px}.projekte h2+p{margin-top:8px;color:var(--leise)}
+.aktion{display:inline-block;margin-top:12px;color:var(--gold);font-weight:600}.projekte a:hover .aktion{text-decoration:underline;text-underline-offset:5px}
+.stuecke{list-style:none;margin:0;padding:0;border-top:1px solid var(--linie)}
+.stuecke a{display:grid;grid-template-columns:clamp(96px,22vw,150px) 1fr auto;gap:clamp(16px,3vw,32px);align-items:center;padding:20px 0;border-bottom:1px solid var(--linie);text-decoration:none}
+.stuecke img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%}.stuecke a:hover h2{color:var(--gold)}.stuecke p{color:var(--leise);margin-top:6px}.stuecke time{color:var(--leise);font-variant-numeric:tabular-nums}
+.stueck{display:grid;grid-template-columns:minmax(0,auto) minmax(300px,1fr);gap:clamp(28px,6vw,80px);align-items:center;padding-top:20px}
+.stueck video{display:block;width:auto;height:min(82vh,860px);max-width:100%;aspect-ratio:9/16;background:#000;border-radius:14px}
+.stueck h1{font-size:clamp(3rem,8vw,5rem)}.stueck .zeile{font-size:1.2rem;color:var(--gold);margin:12px 0 18px}
+button{font:inherit;font-weight:600;margin-top:26px;padding:13px 24px;min-height:48px;border:0;border-radius:10px;background:var(--rot);color:#16060a;cursor:pointer}button:hover{background:#ff5866}
+dl{margin:36px 0 0;padding-top:22px;border-top:1px solid var(--linie);font-size:.96rem}dt{color:var(--leise)}dd{margin:0 0 12px}dd a{text-underline-offset:4px;text-decoration-color:var(--leise)}
+footer{padding:64px 0 40px;color:var(--leise);font-size:.95rem}
+@media(max-width:760px){.stueck{grid-template-columns:1fr;padding-top:8px}.stueck video{height:auto;width:100%;max-height:80vh;object-fit:contain}.stuecke a{grid-template-columns:96px 1fr}.stuecke time{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Libiamo – Remixing Classics</title>
+<meta name="description" content="Verdi, 1853. Drum and Bass, 2026.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b090c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Libiamo – Remixing Classics">
+<meta property="og:description" content="Verdi, 1853. Drum and Bass, 2026.">
+<meta property="og:url" content="https://fewoxxprivate.github.io/musik/libiamo/">
+<meta property="og:image" content="https://fewoxxprivate.github.io/musik/libiamo/teilen.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../symbol.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../stil.css">
+</head>
+<body>
+<nav><a href="../">← Remixing Classics</a></nav>
+<main class="stueck">
+<video controls playsinline preload="metadata" poster="poster.jpg" width="1080" height="1920" aria-label="Video zu Libiamo"><source src="libiamo.mp4" type="video/mp4"></video>
+<div><h1>Libiamo</h1><p class="zeile">Verdi, 1853. Drum and Bass, 2026.</p><p>Das Trinklied aus „La Traviata“ zählt bis drei, Drum and Bass zählt bis vier. Das Video zeigt, wie beides zusammenfindet: schneiden, verschieben, neuer Bass, Drop.</p><button id="teilen" type="button">Link teilen</button><dl><dt>Gesang</dt><dd><a href="https://archive.org/details/78_traviata-brindisi-libiam-nei-lieti-calici-a-bumper-well-drain_enrico-caruso-alma_gbia0028426a">Enrico Caruso und Alma Gluck, 1914</a></dd><dt>Gesang und Orchester</dt><dd><a href="https://commons.wikimedia.org/wiki/File:%22Brindisi%22_from_La_Traviata_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3">Singing Sergeants, United States Air Force Band, 2011</a></dd><dt>Drums</dt><dd><a href="https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples">Sonic Pi Samples, CC0</a></dd></dl></div>
+</main>
+<footer></footer>
+<script>
+document.getElementById("teilen").addEventListener("click", async ev => {
+  const b = ev.currentTarget, u = location.href.split("#")[0];
+  try {
+    if (navigator.share && matchMedia("(pointer:coarse)").matches) { await navigator.share({title: document.title, url: u}); return; }
+    await navigator.clipboard.writeText(u); b.textContent = "Link kopiert";
+  } catch (f) { if (f.name !== "AbortError") b.textContent = u; }
+  setTimeout(() => b.textContent = "Link teilen", 2500);
+});
+</script>
+</body>
+</html>
