@@ -24,3 +24,25 @@ dl{margin:36px 0 0;padding-top:22px;border-top:1px solid var(--linie);font-size:
 footer{padding:64px 0 40px;color:var(--leise);font-size:.95rem}
 @media(max-width:760px){.stueck{grid-template-columns:1fr;padding-top:8px}.stueck video{height:auto;width:100%;max-height:80vh;object-fit:contain}.stuecke a{grid-template-columns:96px 1fr}.stuecke time{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.reiter{display:inline-flex;gap:4px;padding:4px;margin:0 0 22px;border:1px solid var(--linie);border-radius:12px}
+.reiter button{margin:0;min-height:44px;padding:10px 20px;background:transparent;color:var(--leise);border-radius:9px}
+.reiter button:hover{background:#1b1519;color:var(--text)}
+.reiter button[aria-selected=true]{background:var(--gold);color:#16060a}
+.reiter span{margin-left:6px;font-weight:400;opacity:.75;font-variant-numeric:tabular-nums}
+.erkl{color:var(--leise);margin:0 0 18px}
+.stuecke.voll a{grid-template-columns:clamp(150px,30vw,260px) 1fr auto}
+.stuecke.voll img{aspect-ratio:16/9;border-radius:10px}
+.weiter{display:inline-block;margin:22px 22px 0 0;color:var(--gold);font-weight:600;text-decoration:none}.weiter:hover{text-decoration:underline;text-underline-offset:5px}
+.stueck .weiter+button{display:block}
+.ganz{padding-top:20px}
+.ganz video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:14px}
+.ganz-text{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);margin-top:36px}
+.ganz .art{color:var(--leise);margin-bottom:8px}.ganz h1{font-size:clamp(2.6rem,7vw,4.4rem)}.ganz .zeile{font-size:1.2rem;color:var(--gold);margin:12px 0 18px}
+.ganz .links{margin:0}.ganz button#teilen{display:block}
+.ganz h2{font-size:1.3rem;margin-bottom:10px}
+.kapitel{list-style:none;margin:0 0 8px;padding:0;border-top:1px solid var(--linie)}
+.kapitel button{display:flex;gap:16px;width:100%;margin:0;min-height:44px;padding:10px 4px;background:none;color:var(--text);font-weight:400;text-align:left;border-radius:0;border-bottom:1px solid var(--linie)}
+.kapitel button:hover{background:#1b1519;color:var(--gold)}
+.kapitel time{color:var(--leise);min-width:3.2em;font-variant-numeric:tabular-nums}
+.ganz dl{margin-top:24px}
+@media(max-width:760px){.ganz-text{grid-template-columns:1fr}.stuecke.voll a{grid-template-columns:130px 1fr}}

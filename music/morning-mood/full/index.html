@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morning Mood (full track) – Remixing Classics</title>
+<meta name="description" content="Grieg, 1875. Drum and bass, 2026.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b090c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Morning Mood (full track) – Remixing Classics">
+<meta property="og:description" content="Grieg, 1875. Drum and bass, 2026.">
+<meta property="og:url" content="https://fewoxxprivate.github.io/music/morning-mood/full/">
+<meta property="og:image" content="https://fewoxxprivate.github.io/music/morning-mood/teilen.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../symbol.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+</head>
+<body>
+<nav><a href="../../#full">← Remixing Classics</a></nav>
+<main class="ganz">
+<video controls playsinline preload="metadata" poster="vorschau.jpg" width="1920" height="1080" aria-label="Video: Morning Mood, full track"><source src="morning-mood-full.mp4" type="video/mp4"></video>
+<div class="ganz-text"><div><p class="art">Full track · 3:50</p><h1>Morning Mood</h1><p class="zeile">Grieg, 1875. Drum and bass, 2026.</p><p>The whole track: Grieg’s flute alone, then counted into four, a bassline that takes over, the real orchestra in the middle and three drops before it fades out.</p>
+<p class="links"><a class="weiter" href="../">Watch the Short, 0:49 →</a></p><button id="teilen" type="button">Share link</button></div>
+<div><h2>Chapters</h2><ol class="kapitel"><li><button type="button" data-t="0"><time>0:00</time>The original flute</button></li><li><button type="button" data-t="15"><time>0:15</time>Counting it into 4/4</button></li><li><button type="button" data-t="32"><time>0:32</time>The bassline takes over</button></li><li><button type="button" data-t="65"><time>1:05</time>Drop 1</button></li><li><button type="button" data-t="87"><time>1:27</time>Plucks</button></li><li><button type="button" data-t="101"><time>1:41</time>The orchestra</button></li><li><button type="button" data-t="123"><time>2:03</time>Build-up</button></li><li><button type="button" data-t="134"><time>2:14</time>Drop 2</button></li><li><button type="button" data-t="156"><time>2:36</time>Breathe</button></li><li><button type="button" data-t="178"><time>2:58</time>Drop 3</button></li><li><button type="button" data-t="211"><time>3:31</time>Outro</button></li></ol><dl><dt>Flute</dt><dd><a href="https://archive.org/details/MusopenCollectionAsFlac">Czech National Symphony Orchestra for Musopen, 2012, public domain</a></dd><dt>Drums</dt><dd><a href="https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples">Sonic Pi samples, CC0</a></dd></dl></div></div>
+</main>
+<footer></footer>
+<script>
+document.getElementById("teilen").addEventListener("click", async ev => {
+  const b = ev.currentTarget, u = location.href.split("#")[0];
+  try {
+    if (navigator.share && matchMedia("(pointer:coarse)").matches) { await navigator.share({title: document.title, url: u}); return; }
+    await navigator.clipboard.writeText(u); b.textContent = "Link copied";
+  } catch (f) { if (f.name !== "AbortError") b.textContent = u; }
+  setTimeout(() => b.textContent = "Share link", 2500);
+});
+</script>
+<script>
+const vid = document.querySelector("video");
+document.querySelectorAll("[data-t]").forEach(b => b.addEventListener("click", () => { vid.currentTime = +b.dataset.t; vid.play(); vid.scrollIntoView({behavior: "smooth", block: "nearest"}); }));
+</script>
+</body>
+</html>

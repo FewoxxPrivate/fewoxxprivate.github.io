@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Libiamo (full track) – Remixing Classics</title>
+<meta name="description" content="Verdi, 1853. Drum and bass, 2026.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b090c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Libiamo (full track) – Remixing Classics">
+<meta property="og:description" content="Verdi, 1853. Drum and bass, 2026.">
+<meta property="og:url" content="https://fewoxxprivate.github.io/music/libiamo/full/">
+<meta property="og:image" content="https://fewoxxprivate.github.io/music/libiamo/teilen.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../symbol.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../stil.css">
+</head>
+<body>
+<nav><a href="../../#full">← Remixing Classics</a></nav>
+<main class="ganz">
+<video controls playsinline preload="metadata" poster="vorschau.jpg" width="1920" height="1080" aria-label="Video: Libiamo, full track"><source src="libiamo-full.mp4" type="video/mp4"></video>
+<div class="ganz-text"><div><p class="art">Full track · 3:31</p><h1>Libiamo</h1><p class="zeile">Verdi, 1853. Drum and bass, 2026.</p><p>The whole track: Caruso and Alma Gluck from 1914 meet a choir from 2011, the waltz is cut into four, and the drinking song runs at 174 BPM from start to finish.</p>
+<p class="links"><a class="weiter" href="../">Watch the Short, 0:49 →</a><a class="weiter" href="https://youtu.be/TnGTYzCw-9g">Watch on YouTube →</a></p><button id="teilen" type="button">Share link</button></div>
+<div><dl><dt>Vocals</dt><dd><a href="https://archive.org/details/78_traviata-brindisi-libiam-nei-lieti-calici-a-bumper-well-drain_enrico-caruso-alma_gbia0028426a">Enrico Caruso and Alma Gluck, 1914</a></dd><dt>Vocals and orchestra</dt><dd><a href="https://commons.wikimedia.org/wiki/File:%22Brindisi%22_from_La_Traviata_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3">Singing Sergeants, United States Air Force Band, 2011</a></dd><dt>Drums</dt><dd><a href="https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples">Sonic Pi samples, CC0</a></dd></dl></div></div>
+</main>
+<footer></footer>
+<script>
+document.getElementById("teilen").addEventListener("click", async ev => {
+  const b = ev.currentTarget, u = location.href.split("#")[0];
+  try {
+    if (navigator.share && matchMedia("(pointer:coarse)").matches) { await navigator.share({title: document.title, url: u}); return; }
+    await navigator.clipboard.writeText(u); b.textContent = "Link copied";
+  } catch (f) { if (f.name !== "AbortError") b.textContent = u; }
+  setTimeout(() => b.textContent = "Share link", 2500);
+});
+</script>
+<script>
+const vid = document.querySelector("video");
+document.querySelectorAll("[data-t]").forEach(b => b.addEventListener("click", () => { vid.currentTime = +b.dataset.t; vid.play(); vid.scrollIntoView({behavior: "smooth", block: "nearest"}); }));
+</script>
+</body>
+</html>
