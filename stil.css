@@ -14,24 +14,16 @@ header{padding:clamp(28px,7vw,72px) 0 clamp(26px,4vw,44px)}header p{margin-top:1
 .projekte .art{color:var(--leise);margin:18px 0 4px}.projekte h2+p{margin-top:8px;color:var(--leise)}
 .aktion{display:inline-block;margin-top:12px;color:var(--gold);font-weight:600}.projekte a:hover .aktion{text-decoration:underline;text-underline-offset:5px}
 .stuecke{list-style:none;margin:0;padding:0;border-top:1px solid var(--linie)}
-.stuecke a{display:grid;grid-template-columns:clamp(96px,22vw,150px) 1fr auto;gap:clamp(16px,3vw,32px);align-items:center;padding:20px 0;border-bottom:1px solid var(--linie);text-decoration:none}
-.stuecke img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%}.stuecke a:hover h2{color:var(--gold)}.stuecke p{color:var(--leise);margin-top:6px}.stuecke time{color:var(--leise);font-variant-numeric:tabular-nums}
+.stuecke li{display:grid;grid-template-columns:clamp(96px,22vw,150px) 1fr;gap:clamp(16px,3vw,32px);align-items:center;padding:20px 0;border-bottom:1px solid var(--linie)}.stuecke .bild{display:block}
+.stuecke img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%}.stuecke p{color:var(--leise);margin-top:6px}.stuecke time{color:var(--leise);font-variant-numeric:tabular-nums}
 .stueck{display:grid;grid-template-columns:minmax(0,auto) minmax(300px,1fr);gap:clamp(28px,6vw,80px);align-items:center;padding-top:20px}
 .stueck video{display:block;width:auto;height:min(82vh,860px);max-width:100%;aspect-ratio:9/16;background:#000;border-radius:14px}
 .stueck h1{font-size:clamp(3rem,8vw,5rem)}.stueck .zeile{font-size:1.2rem;color:var(--gold);margin:12px 0 18px}
 button{font:inherit;font-weight:600;margin-top:26px;padding:13px 24px;min-height:48px;border:0;border-radius:10px;background:var(--rot);color:#16060a;cursor:pointer}button:hover{background:#ff5866}
 dl{margin:36px 0 0;padding-top:22px;border-top:1px solid var(--linie);font-size:.96rem}dt{color:var(--leise)}dd{margin:0 0 12px}dd a{text-underline-offset:4px;text-decoration-color:var(--leise)}
 footer{padding:64px 0 40px;color:var(--leise);font-size:.95rem}
-@media(max-width:760px){.stueck{grid-template-columns:1fr;padding-top:8px}.stueck video{height:auto;width:100%;max-height:80vh;object-fit:contain}.stuecke a{grid-template-columns:96px 1fr}.stuecke time{display:none}}
+@media(max-width:760px){.stueck{grid-template-columns:1fr;padding-top:8px}.stueck video{height:auto;width:100%;max-height:80vh;object-fit:contain}.stuecke li{grid-template-columns:96px 1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-.reiter{display:inline-flex;gap:4px;padding:4px;margin:0 0 22px;border:1px solid var(--linie);border-radius:12px}
-.reiter button{margin:0;min-height:44px;padding:10px 20px;background:transparent;color:var(--leise);border-radius:9px}
-.reiter button:hover{background:#1b1519;color:var(--text)}
-.reiter button[aria-selected=true]{background:var(--gold);color:#16060a}
-.reiter span{margin-left:6px;font-weight:400;opacity:.75;font-variant-numeric:tabular-nums}
-.erkl{color:var(--leise);margin:0 0 18px}
-.stuecke.voll a{grid-template-columns:clamp(150px,30vw,260px) 1fr auto}
-.stuecke.voll img{aspect-ratio:16/9;border-radius:10px}
 .weiter{display:inline-block;margin:22px 22px 0 0;color:var(--gold);font-weight:600;text-decoration:none}.weiter:hover{text-decoration:underline;text-underline-offset:5px}
 .stueck .weiter+button{display:block}
 .ganz{padding-top:20px}
@@ -45,4 +37,8 @@ footer{padding:64px 0 40px;color:var(--leise);font-size:.95rem}
 .kapitel button:hover{background:#1b1519;color:var(--gold)}
 .kapitel time{color:var(--leise);min-width:3.2em;font-variant-numeric:tabular-nums}
 .ganz dl{margin-top:24px}
-@media(max-width:760px){.ganz-text{grid-template-columns:1fr}.stuecke.voll a{grid-template-columns:130px 1fr}}
+@media(max-width:760px){.ganz-text{grid-template-columns:1fr}}
+.wahlen{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.wahl{display:inline-flex;align-items:baseline;gap:10px;min-height:44px;padding:10px 16px;border:1px solid var(--linie);border-radius:999px;text-decoration:none;font-weight:600;transition:border-color .2s,background .2s}
+.wahl time{font-weight:400;color:var(--leise);font-variant-numeric:tabular-nums}
+.wahl:hover{border-color:var(--gold);background:#1b1519}.wahl:hover span{color:var(--gold)}
